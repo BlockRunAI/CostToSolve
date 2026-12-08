@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "corpus": "RouterBench matrix example",
+  "models": [
+    { "id": "provider/economy-model", "role": "fixed-economy" },
+    { "id": "provider/premium-model", "role": "fixed-premium" }
+  ],
+  "outcomes": [
+    {
+      "taskId": "ifeval-example",
+      "model": "provider/economy-model",
+      "runIndex": 0,
+      "success": true,
+      "constraintCompliant": true,
+      "actualCostUsd": 0.001,
+      "totalLatencyMs": 900
+    },
+    {
+      "taskId": "ifeval-example",
+      "model": "provider/premium-model",
+      "runIndex": 0,
+      "success": true,
+      "constraintCompliant": true,
+      "actualCostUsd": 0.01,
+      "totalLatencyMs": 1300
+    }
+  ],
+  "decisions": [
+    { "taskId": "ifeval-example", "runIndex": 0, "policy": "v2-rules", "model": "provider/premium-model" },
+    { "taskId": "ifeval-example", "runIndex": 0, "policy": "v3-portfolio", "model": "provider/economy-model" }
+  ]
+}

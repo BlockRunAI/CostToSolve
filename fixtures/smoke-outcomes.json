@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {"id":"chat-001","type":"chat"},
+    {"id":"debug-001","type":"debug"},
+    {"id":"agent-001","type":"code_agent"},
+    {"id":"json-001","type":"extraction"}
+  ],
+  "outcomes": [
+    {"taskId":"chat-001","model":"google/gemini-2.5-flash","success":true,"costUsd":0.001,"ttftMs":220,"totalLatencyMs":700,"toolSchemaValid":true,"constraintCompliant":true},
+    {"taskId":"chat-001","model":"moonshot/kimi-k2.7","success":true,"costUsd":0.005,"ttftMs":650,"totalLatencyMs":1300,"toolSchemaValid":true,"constraintCompliant":true},
+    {"taskId":"debug-001","model":"google/gemini-3.1-pro","success":false,"costUsd":0.021,"ttftMs":900,"totalLatencyMs":6000,"toolSchemaValid":true,"constraintCompliant":true},
+    {"taskId":"debug-001","model":"openai/gpt-5.3-codex","success":true,"costUsd":0.026,"ttftMs":720,"totalLatencyMs":8100,"toolSchemaValid":true,"constraintCompliant":true},
+    {"taskId":"agent-001","model":"anthropic/claude-sonnet-4.6","success":true,"costUsd":0.061,"ttftMs":900,"totalLatencyMs":14000,"toolSchemaValid":true,"constraintCompliant":true},
+    {"taskId":"agent-001","model":"moonshot/kimi-k2.7","success":true,"costUsd":0.032,"ttftMs":760,"totalLatencyMs":11200,"toolSchemaValid":true,"constraintCompliant":true},
+    {"taskId":"json-001","model":"google/gemini-2.5-flash","success":false,"costUsd":0.002,"ttftMs":240,"totalLatencyMs":800,"toolSchemaValid":false,"constraintCompliant":true},
+    {"taskId":"json-001","model":"moonshot/kimi-k2.7","success":true,"costUsd":0.007,"ttftMs":680,"totalLatencyMs":1600,"toolSchemaValid":true,"constraintCompliant":true}
+  ],
+  "decisions": [
+    {"router":"v2-rules","taskId":"chat-001","model":"google/gemini-2.5-flash"},
+    {"router":"v3-portfolio","taskId":"chat-001","model":"google/gemini-2.5-flash"},
+    {"router":"v2-rules","taskId":"debug-001","model":"google/gemini-3.1-pro"},
+    {"router":"v3-portfolio","taskId":"debug-001","model":"openai/gpt-5.3-codex"},
+    {"router":"v2-rules","taskId":"agent-001","model":"anthropic/claude-sonnet-4.6"},
+    {"router":"v3-portfolio","taskId":"agent-001","model":"moonshot/kimi-k2.7"},
+    {"router":"v2-rules","taskId":"json-001","model":"google/gemini-2.5-flash"},
+    {"router":"v3-portfolio","taskId":"json-001","model":"moonshot/kimi-k2.7"}
+  ]
+}

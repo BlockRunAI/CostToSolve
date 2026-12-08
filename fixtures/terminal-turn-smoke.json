@@ -1,0 +1,6 @@
+{
+  "instruction": "Create /tmp/routerbench-smoke.txt containing the word ok, then verify it.",
+  "screen": "root@routerbench:/workspace#",
+  "transcript": "",
+  "maxSpendUsd": 0.1
+}

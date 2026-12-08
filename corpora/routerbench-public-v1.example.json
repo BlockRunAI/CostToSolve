@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "2.0",
+  "corpus": "RouterBench Public v1",
+  "purpose": "Schema example only; this file contains no third-party task content and must not be used for scoring.",
+  "selection": {
+    "seed": "routerbench-public-v1-2026-07",
+    "algorithm": "schema example",
+    "generatedFromRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105"
+  },
+  "tasks": [
+    {
+      "id": "ifeval-1389",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1389",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": { "kind": "upstream_executable", "adapter": "ifeval" },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1389",
+      "sourceArtifactSha256": "47fbde0aac445dd2613ccafb8eb80f9cd989427b1d793f59a7ce5c6dca4ab080",
+      "repeats": 1,
+      "dimensions": ["change_case", "keywords"]
+    }
+  ]
+}

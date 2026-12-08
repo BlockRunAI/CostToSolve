@@ -1,0 +1,2374 @@
+{
+  "schemaVersion": "2.0",
+  "corpus": "RouterBench Public v1 — core seed",
+  "status": "public-source slice; not the complete 600-task release corpus",
+  "selection": {
+    "seed": "routerbench-public-v1-2026-07",
+    "algorithm": "round-robin by first IFEval instruction family; stable SHA-256 ordering within family",
+    "generatedFromRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+    "sourceRows": 541,
+    "selectedRows": 80
+  },
+  "tasks": [
+    {
+      "id": "ifeval-1389",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1389",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1389",
+      "sourceArtifactSha256": "47fbde0aac445dd2613ccafb8eb80f9cd989427b1d793f59a7ce5c6dca4ab080",
+      "repeats": 1,
+      "dimensions": [
+        "change_case",
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3324",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3324",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3324",
+      "sourceArtifactSha256": "0c1bc13ebcde14c8cf56c6efbf77b0a1c443f95f5d4e7557180286618e4c12ba",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-2136",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2136",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2136",
+      "sourceArtifactSha256": "95f8b38c51658e9b7709309b01c61943347226e6e9c55e2fa5c2a985baf64cbe",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-1548",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1548",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1548",
+      "sourceArtifactSha256": "447e748ee93b3b57badd257c4fce96b051678fb9ee885d45f131be7e4b00f283",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-1130",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1130",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1130",
+      "sourceArtifactSha256": "aa22786da56bcd91f9cf2afd968b56e7a2bfaa09d5aee8d8270312bc298ac456",
+      "repeats": 1,
+      "dimensions": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3653",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3653",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3653",
+      "sourceArtifactSha256": "930033f2ed87244028eb2ff4815508f50c740de43a997f76ff9df7ab1f80ba57",
+      "repeats": 1,
+      "dimensions": [
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-2416",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2416",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2416",
+      "sourceArtifactSha256": "1f854431879106d26b66f1537dfea8a3cf639b2f0232b92ade331ab872d8be60",
+      "repeats": 1,
+      "dimensions": [
+        "change_case",
+        "keywords",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-1418",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1418",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1418",
+      "sourceArtifactSha256": "4d9439084968bd824aada27f4984788c8d2275a91c5f624bfa5c94d4e949a52a",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-142",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "142",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=142",
+      "sourceArtifactSha256": "9e6eb325c955517d128ec6b6df741913fc428b000c2b5520f42b89af44c77415",
+      "repeats": 1,
+      "dimensions": [
+        "keywords",
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-2820",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2820",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2820",
+      "sourceArtifactSha256": "af5f6e226663fcb97f368430820476eb9a8ab9905800dd548c40c873d440520c",
+      "repeats": 1,
+      "dimensions": [
+        "change_case"
+      ]
+    },
+    {
+      "id": "ifeval-2713",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2713",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2713",
+      "sourceArtifactSha256": "f68cb42032f50110f1cc1fd09c4fa0406199bacfdbe90736c99064cfd93091ee",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-2273",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2273",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2273",
+      "sourceArtifactSha256": "9cc013c450c1de582f07530a1303ee7701cc529007b9c7fb236f4d0afcbc07e2",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-2807",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2807",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2807",
+      "sourceArtifactSha256": "7044bdbaa722fb3feec677e30084c953405609b5d721ddf8cb2f026f78052a6f",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-1498",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1498",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1498",
+      "sourceArtifactSha256": "e2be718740da0e87cde0e936a1f26a63b81372defca1ab94186d581c0d0e8f53",
+      "repeats": 1,
+      "dimensions": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3191",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3191",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3191",
+      "sourceArtifactSha256": "f4d8dc38bb34787665471c8f0cae8e68d4040a338940f403c703ac29be239042",
+      "repeats": 1,
+      "dimensions": [
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-1609",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1609",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1609",
+      "sourceArtifactSha256": "0fb200ca0abfc8a9a492fd0500a7d97bfbfa25249fa9bb0944cb1ae1c5ca4fe3",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints",
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-2798",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2798",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2798",
+      "sourceArtifactSha256": "518fb402e1ab206cfa6a3c9c63389207e95e111a125e40d81f0ab50e71d5ed8f",
+      "repeats": 1,
+      "dimensions": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-1128",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1128",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1128",
+      "sourceArtifactSha256": "d6cca207b4a4564fe7a2a8e4f27b47bc0fe531346cf638a2e82eaaf63863f28b",
+      "repeats": 1,
+      "dimensions": [
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-3513",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3513",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3513",
+      "sourceArtifactSha256": "aa4fda0553a3f75e2b742e25cde8bab0b3d9035bb0819d1e2d7ba931d4c52a1d",
+      "repeats": 1,
+      "dimensions": [
+        "change_case"
+      ]
+    },
+    {
+      "id": "ifeval-2904",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2904",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2904",
+      "sourceArtifactSha256": "cb05b95dab6417676724b9fd02b7e28a9da0c6951bc678880acb9a3136ed039a",
+      "repeats": 1,
+      "dimensions": [
+        "combination"
+      ]
+    },
+    {
+      "id": "ifeval-3619",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3619",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3619",
+      "sourceArtifactSha256": "695048b73f10f243b94f33749f4b7db16bd59d080e0fc1afa5a4445bfb423217",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-1601",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1601",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1601",
+      "sourceArtifactSha256": "75e5d8354766d0980f9c99493694545384debd570f062e0f140ba556763cf309",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-2471",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2471",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2471",
+      "sourceArtifactSha256": "7b7b78eef7ce535323209931bdc9abd10977017c486b5f366df178cc07024d53",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content",
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3502",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3502",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3502",
+      "sourceArtifactSha256": "176b772d5eec8de9db1170eea06306db88790e50366fb85f0b0142602a6b3b60",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-292",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "292",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=292",
+      "sourceArtifactSha256": "55ddbd4393d4cbfbff1ff3f30ee41be3ff029c998c472bf53419785953a89a7d",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-1944",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1944",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1944",
+      "sourceArtifactSha256": "3bb4403a94acf505f5b33bdf444451ea1f63c7e290b1ebabe82409c1e21b0693",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-2532",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2532",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2532",
+      "sourceArtifactSha256": "a21fa67d5a8885bced9795b88c6d59fee1666088569aa7f11694576ab3cbf188",
+      "repeats": 1,
+      "dimensions": [
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-2517",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2517",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2517",
+      "sourceArtifactSha256": "a1718c8420eb825d728cb8fb2d7a275bc6e763a727476b74c64e77076f49f1a3",
+      "repeats": 1,
+      "dimensions": [
+        "change_case"
+      ]
+    },
+    {
+      "id": "ifeval-1591",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1591",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1591",
+      "sourceArtifactSha256": "5db8b089644e954f350a359033698ca2ebf1c485659181244a9fd4adc05dc418",
+      "repeats": 1,
+      "dimensions": [
+        "combination"
+      ]
+    },
+    {
+      "id": "ifeval-2622",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2622",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2622",
+      "sourceArtifactSha256": "99ca25b154ed2bded0e5260b6144517b13bb44afeb58773563110e75ba7d9c10",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-2404",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2404",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2404",
+      "sourceArtifactSha256": "9b5fe533d35cc0ceebb84ac06ad2726409718b4abacd7e03ff51b77d7daf4922",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-3109",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3109",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3109",
+      "sourceArtifactSha256": "7b4d0bf713a4529e86a60662b24841393d707d455af7d587d966f72f020f3390",
+      "repeats": 1,
+      "dimensions": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-2309",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2309",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2309",
+      "sourceArtifactSha256": "33b7a311b8b5023182714be94398b5f2e524c4bb528459ee396eb7918134eeee",
+      "repeats": 1,
+      "dimensions": [
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-19",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "19",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=19",
+      "sourceArtifactSha256": "75f9f7465cfec3efe529f67d722b2b5dc47593c12f28d0f521c836aa2354736d",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-2245",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2245",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2245",
+      "sourceArtifactSha256": "858b0b41eda41e7a617e677c23e542dc281751108fb5b5af79448793a020c890",
+      "repeats": 1,
+      "dimensions": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-1658",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1658",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1658",
+      "sourceArtifactSha256": "b4ce8a5ef2e70a571fc0885985934f3e0ed182e500a46a023ecb3661c445aac5",
+      "repeats": 1,
+      "dimensions": [
+        "keywords",
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-1593",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1593",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1593",
+      "sourceArtifactSha256": "c9d6a2134f5276747aa6239caad2ec0fc920486946d0f34cf22f3ba2bc097856",
+      "repeats": 1,
+      "dimensions": [
+        "change_case"
+      ]
+    },
+    {
+      "id": "ifeval-3484",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3484",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3484",
+      "sourceArtifactSha256": "6b49df77309a59af3ed81551da8c2ab47f8b8725a8cc31fb8911a6bb6d3be938",
+      "repeats": 1,
+      "dimensions": [
+        "combination"
+      ]
+    },
+    {
+      "id": "ifeval-218",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "218",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=218",
+      "sourceArtifactSha256": "23db1a022e30d20179217e45632ba4384d48af622f654cdb7263f275363ba234",
+      "repeats": 1,
+      "dimensions": [
+        "change_case",
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-102",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "102",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=102",
+      "sourceArtifactSha256": "0b74d0e1c8d2859a2ab309cbf105b2ab77b7eac4498f759d1cc7fd3ec12d7ea5",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-3345",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3345",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3345",
+      "sourceArtifactSha256": "d1954964ccb46fe400473c0ff8b14c0ff828f9deff1d1876f24d7302dd645657",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3305",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3305",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3305",
+      "sourceArtifactSha256": "4f81494760afc2e02a3d94561c8937ac13db9f6fd176ca36b8018f9bbee4fb99",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "keywords",
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-1092",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1092",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1092",
+      "sourceArtifactSha256": "e2f65e7ba288095a0849742c7a052efc01467eec0f728536b239503cbe5d1cdc",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-3615",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3615",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3615",
+      "sourceArtifactSha256": "39ac5359c3b01fab28fec5eb47c791a99e306a08a9b369e5309bfcf912bb7e8b",
+      "repeats": 1,
+      "dimensions": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-2505",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2505",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2505",
+      "sourceArtifactSha256": "5e701960c1cd5b3dd14d93b290c658404b8faf0377165cabde9b70cfa28436e7",
+      "repeats": 1,
+      "dimensions": [
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-1535",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1535",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1535",
+      "sourceArtifactSha256": "f3f24a88caa9422f7ee6e1618cb4dc34fd6e1e542c5bdc85b94420a2cd4ae59e",
+      "repeats": 1,
+      "dimensions": [
+        "change_case",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-2063",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2063",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2063",
+      "sourceArtifactSha256": "31f29acc538b9cc5c9cf96f1a2309a80534b3de736dee4b9d4686cce127c8890",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-3494",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3494",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3494",
+      "sourceArtifactSha256": "515dbd564fef2efd9c881bef9c710863708e193fed18b13762791937713d5065",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content",
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-3629",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3629",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3629",
+      "sourceArtifactSha256": "31fd3ac6c4d40d1e9cf90d0c943f65859921943b41a832bc562adb05ec480bef",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-2583",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2583",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2583",
+      "sourceArtifactSha256": "6f318280f0729b0c68003f6d7ccfed6d036d6bd0b6aedd40645eeb17f6356c20",
+      "repeats": 1,
+      "dimensions": [
+        "keywords",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-1477",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1477",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1477",
+      "sourceArtifactSha256": "0d5360ebae1b37dfa245081542f09764d02152cd20ae4b6281cbea87b2ca3a22",
+      "repeats": 1,
+      "dimensions": [
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-2246",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2246",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2246",
+      "sourceArtifactSha256": "054182dd7ccfbbec58a01c95d041d5e03a6398c7447d18f2a6b0800d5dabae32",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content",
+        "keywords",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-3323",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3323",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3323",
+      "sourceArtifactSha256": "051807f949b5a0266ce8edcb32e179b19bdbdddf410ff670c61b2d596b0b728f",
+      "repeats": 1,
+      "dimensions": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-2268",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2268",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2268",
+      "sourceArtifactSha256": "cced4590b76a94fe1e7d984d1b78f18d63610d093755fdffaa608edb8bde6ec6",
+      "repeats": 1,
+      "dimensions": [
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-3534",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3534",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3534",
+      "sourceArtifactSha256": "eaf4bc6441ddfb24b003721a68cae13ac2326fe43f18903734e835eb073131fd",
+      "repeats": 1,
+      "dimensions": [
+        "change_case",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-2739",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2739",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2739",
+      "sourceArtifactSha256": "04bc479805a8d2825bddec9ff8c9982d917e2ad8da67cebab24d5f1e15e1f5a5",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-1619",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1619",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1619",
+      "sourceArtifactSha256": "f5f2b58fd3c8f67931da92086fc3882e2ea58bcc534bc42499c185b43f01fb41",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-2616",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2616",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2616",
+      "sourceArtifactSha256": "9a9c155316e7036ae7e5ebf2d8d5b87ac64aac5b80c1837a34a544b43a8bda15",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3595",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3595",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3595",
+      "sourceArtifactSha256": "2e218c1b78f5e9b0ce57ecffb3498f2b3206e5e2bc28c0fb68303db37568eb06",
+      "repeats": 1,
+      "dimensions": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-1108",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1108",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1108",
+      "sourceArtifactSha256": "9310f472f19cc0cf04f1782d4596f89c620fb5ba9b689c996b6037336308d23a",
+      "repeats": 1,
+      "dimensions": [
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-2250",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2250",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2250",
+      "sourceArtifactSha256": "33565658365658d77557348db52fbf80f2a2c0ab35e9ed8bd0ee1022596d526b",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-1300",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1300",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1300",
+      "sourceArtifactSha256": "4bfcc6ad5d22997f4621021132bbd9e84506ea34c2bc3871223e6234d447de43",
+      "repeats": 1,
+      "dimensions": [
+        "keywords",
+        "length_constraints",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-281",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "281",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=281",
+      "sourceArtifactSha256": "63f5270f481ccfa05615d453468013a78e074503a94999b5471c29559f955c58",
+      "repeats": 1,
+      "dimensions": [
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-1361",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1361",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1361",
+      "sourceArtifactSha256": "83ee2b6c8f3a566f1ddbd79c4aa277234ee43052cf87af2dbd44d460f6817179",
+      "repeats": 1,
+      "dimensions": [
+        "change_case"
+      ]
+    },
+    {
+      "id": "ifeval-3281",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3281",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3281",
+      "sourceArtifactSha256": "6819285cb3b661a2ad006b99e2ac6d2bd1c3e83eaa184f389fa286861edcc64c",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-1927",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1927",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1927",
+      "sourceArtifactSha256": "ecb9883e0c0fffa827be25b5ae1022796baae318640a4a4976975a85725a0158",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-1551",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1551",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1551",
+      "sourceArtifactSha256": "e03c7339932bc14e2f26917ab5a1521b4a5b9f168d65ebbc58716746ae8daf45",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-1174",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1174",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1174",
+      "sourceArtifactSha256": "8116c07e15ec3b3e181088aba7037df5c471136741994da6c210a141ec4f811a",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "keywords",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-3311",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3311",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3311",
+      "sourceArtifactSha256": "2946bdd7398a640aac3559d843f8edecc9f926848e25aae158a688cf285bc5cd",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "keywords",
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-2549",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2549",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2549",
+      "sourceArtifactSha256": "c7595fb6a60d3039e37ae0f662d3ea5a81a90cce69b2e035d079be22b813951b",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content",
+        "keywords",
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-1738",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1738",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1738",
+      "sourceArtifactSha256": "ff5d7d67851be81e28a0270f011dafc6aaffdf91022b9bedb040d5ff2f45b85c",
+      "repeats": 1,
+      "dimensions": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-2303",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2303",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2303",
+      "sourceArtifactSha256": "f1003d957c9e93ed3453211e125ac92e571278a4d57dfc3cda2d5588bf6262f8",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints",
+        "startend"
+      ]
+    },
+    {
+      "id": "ifeval-3186",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3186",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3186",
+      "sourceArtifactSha256": "faf548bcc586d9b60d10773eea094e6e6b49771609cb28f5a49add5bf9724f15",
+      "repeats": 1,
+      "dimensions": [
+        "change_case"
+      ]
+    },
+    {
+      "id": "ifeval-1582",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "1582",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=1582",
+      "sourceArtifactSha256": "cf9a6847afed9ae8b52669fb8bcc1ecd43b62250c5cbebb98ab5158e8dd60ec2",
+      "repeats": 1,
+      "dimensions": [
+        "combination",
+        "language",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "ifeval-2628",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2628",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2628",
+      "sourceArtifactSha256": "439853c115b5e69e65d9fa92e347d16349e196f1b0c4cd411a55d291916283d6",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_content"
+      ]
+    },
+    {
+      "id": "ifeval-3697",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3697",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3697",
+      "sourceArtifactSha256": "f4f0bb4b9256c7965c002101ef9e017e434c10e97d93a5afa36f601de8ebfe0a",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format"
+      ]
+    },
+    {
+      "id": "ifeval-2142",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2142",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2142",
+      "sourceArtifactSha256": "4cf99b489675124ae452992d9f7f08572c76c1331e50db1bc055e55ac0febd84",
+      "repeats": 1,
+      "dimensions": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "ifeval-3112",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "3112",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=3112",
+      "sourceArtifactSha256": "403dcbf1d3d8be9b91791a85e053492e2200ca4d74af6674ee5de42a02f4875b",
+      "repeats": 1,
+      "dimensions": [
+        "language"
+      ]
+    },
+    {
+      "id": "ifeval-2859",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2859",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2859",
+      "sourceArtifactSha256": "01840f5067d2a86873946a9af0e7871317bd9cedd11e455ff88ad82ef42ee03f",
+      "repeats": 1,
+      "dimensions": [
+        "length_constraints"
+      ]
+    },
+    {
+      "id": "ifeval-2230",
+      "public": true,
+      "source": "ifeval",
+      "upstreamId": "2230",
+      "upstreamRevision": "ec7c3d346277b737bc2decffcd1b533d4b7ec105",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/google-research/google-research/blob/master/README.md",
+      "taskDataLicenseReviewed": true,
+      "bucket": "instruction_following",
+      "track": "core",
+      "domain": "instruction-following",
+      "language": "en",
+      "modality": "text",
+      "interaction": "single_turn",
+      "costClass": "low",
+      "split": "test",
+      "adaptation": "Prompt and upstream executable instruction checks are preserved without semantic rewriting.",
+      "validator": {
+        "kind": "upstream_executable",
+        "adapter": "ifeval"
+      },
+      "artifactRef": "https://raw.githubusercontent.com/google-research/google-research/ec7c3d346277b737bc2decffcd1b533d4b7ec105/instruction_following_eval/data/input_data.jsonl#key=2230",
+      "sourceArtifactSha256": "cde2507644b5da545f4f3bbf5dbd589ad9e072b3bd7bc46b64abc674222ce533",
+      "repeats": 1,
+      "dimensions": [
+        "detectable_format",
+        "punctuation"
+      ]
+    }
+  ]
+}

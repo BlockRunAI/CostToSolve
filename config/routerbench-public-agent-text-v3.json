@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "benchmark": "RouterBench Public Agent-text v3",
+  "seed": "routerbench-public-agent-text-v3-2026-07",
+  "targetTasks": 600,
+  "minimumLanguages": 4,
+  "maximumSingleSourceShare": 0.2,
+  "maximumSingleDomainShare": 0.25,
+  "tracks": [
+    {
+      "id": "agent",
+      "target": 430,
+      "suites": [
+        { "source": "tau-bench", "target": 100, "bucket": "agent_session", "costClass": "medium", "role": "strict_agent_execution" },
+        { "source": "swe-bench-verified", "target": 80, "bucket": "code_agent", "costClass": "high", "role": "strict_agent_execution" },
+        { "source": "terminal-bench", "target": 80, "bucket": "terminal_agent", "costClass": "high", "role": "strict_agent_execution" },
+        { "source": "browsecomp", "target": 90, "bucket": "web_research", "costClass": "high", "role": "strict_agent_execution" },
+        { "source": "ifeval", "target": 80, "bucket": "instruction_following", "costClass": "low", "role": "agent_control" }
+      ]
+    },
+    {
+      "id": "core",
+      "target": 110,
+      "suites": [
+        { "source": "gpqa-diamond", "target": 60, "bucket": "reasoning", "costClass": "low" },
+        { "source": "mgsm", "target": 50, "bucket": "multilingual", "costClass": "low" }
+      ]
+    },
+    {
+      "id": "context-multimodal",
+      "target": 60,
+      "suites": [
+        { "source": "ruler", "target": 60, "bucket": "long_context", "costClass": "medium" }
+      ]
+    }
+  ],
+  "scoreWeights": {
+    "strictAgentExecution": 0.7,
+    "agentControl": 0.1,
+    "longContext": 0.1,
+    "coreGeneralization": 0.1
+  },
+  "releaseGates": {
+    "minimumTaskCount": 600,
+    "minimumAgentTaskShare": 0.71,
+    "minimumStrictAgentExecutionShare": 0.58,
+    "minimumExecutableValidatorShare": 0.85,
+    "minimumThreeRunTaskShare": 0.4,
+    "requireTextOnlyPrimaryBenchmark": true,
+    "requireCompleteOutcomeMatrix": true,
+    "requireFixedPremium": true,
+    "requireFixedEconomy": true,
+    "requireOracle": true,
+    "requireActualSettlementCost": true,
+    "requireTaskClusterConfidenceIntervals": true,
+    "requireAgentAggregate95CiAboveZero": true,
+    "requireNoMaterialRegressionPerAgentSource": true,
+    "requireHardConstraintCompliance": true,
+    "forbidCoreCompensationForAgentRegression": true
+  }
+}

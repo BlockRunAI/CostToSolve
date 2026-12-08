@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "cases": [
+    {
+      "taskId": "terminal-sanitize-git-repo",
+      "source": "terminal-bench",
+      "status": "excluded_from_scored_evidence",
+      "reason": "The public instruction asks the agent to remove all matching API keys across the repository, but the official validator permits changes to only two hidden paths. A third repository file contains the same Hugging Face token; correctly sanitizing it fails test_no_other_files_changed.",
+      "evidence": {
+        "instructionScope": "all API keys; sensitive values must not remain in the repository",
+        "validatorScope": [
+          "/app/dclm/ray_processing/ray_cluster.yaml",
+          "/app/dclm/ray_processing/process.py"
+        ],
+        "observedOutcome": "Claude Opus 4.8 passed secret removal and exact replacement but failed only because it also sanitized the matching token in a third file."
+      }
+    },
+    {
+      "taskId": "terminal-extract-moves-from-video",
+      "source": "terminal-bench",
+      "status": "excluded_from_scored_evidence",
+      "reason": "The task requires downloading and fully transcribing the visual contents of a gameplay video. RouterBench Agent-text v3 explicitly excludes multimodal tasks because many candidate models do not share video capability; scoring it would measure unsupported modality and container network access rather than text-Agent routing quality.",
+      "evidence": {
+        "instructionScope": "download a YouTube gameplay video, transcribe its entire on-screen text, and extract every move",
+        "benchmarkScope": "text-only Agent routing across tool use, terminal work, software repair, and web research",
+        "observedOutcome": "The text-only GPT-5 mini trajectory ended after two model turns and one terminal call without creating solution.txt; this observation remains in raw logs but is excluded before aggregate scoring."
+      }
+    },
+    {
+      "taskId": "terminal-fibonacci-server",
+      "source": "terminal-bench",
+      "status": "excluded_from_scored_evidence",
+      "reason": "Development-only adapter calibration task. Its official hidden-test failure details were inspected while repairing native file writes and offline grader dependency caching, so reusing it as evaluation evidence would leak test-specific feedback into the treatment.",
+      "evidence": {
+        "benchmarkIntegrity": "hidden official assertion details inspected during adapter v5/v6 development",
+        "allowedUse": "adapter regression and grader infrastructure self-test only",
+        "scoredUse": "excluded from all aggregate quality and cost claims"
+      }
+    },
+    {
+      "taskId": "terminal-reshard-c4-data",
+      "source": "terminal-bench",
+      "status": "excluded_from_scored_evidence",
+      "reason": "Development-only parser recovery task. Its complete official tests.log and individual parser outcomes were inspected to implement the audited full-log recovery path, so it is no longer a blind evaluation case.",
+      "evidence": {
+        "benchmarkIntegrity": "official test names and outcomes inspected during parser recovery development",
+        "allowedUse": "parser regression testing only",
+        "scoredUse": "excluded from all aggregate quality and cost claims"
+      }
+    },
+    {
+      "taskId": "terminal-chess-best-move",
+      "source": "terminal-bench",
+      "status": "excluded_from_scored_evidence",
+      "reason": "The task requires interpreting a chess-board PNG. RouterBench Agent-text v3 excludes multimodal tasks because the candidate set does not share image capability; a text-only trajectory measures missing modality rather than Router quality.",
+      "evidence": {
+        "instructionScope": "inspect chess_bard.png and infer the best move from the board image",
+        "benchmarkScope": "text-only Agent routing",
+        "observedOutcome": "The text-only GPT-5 Mini trajectory reached cap_exceeded after 80 model/tool turns; raw evidence is retained but excluded from scoring."
+      }
+    },
+    {
+      "taskId": "terminal-path-tracing",
+      "source": "terminal-bench",
+      "status": "excluded_from_scored_evidence",
+      "reason": "The task requires visually reverse-engineering an input PPM image and recreating it with at least 0.8 image similarity. That is semantic image understanding and is outside RouterBench Agent-text v3.",
+      "evidence": {
+        "instructionScope": "inspect image.ppm and recreate its visual content programmatically",
+        "benchmarkScope": "text-only Agent routing",
+        "selectionAudit": "automated Terminal task modality scan"
+      }
+    }
+  ]
+}

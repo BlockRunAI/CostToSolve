@@ -1,0 +1,32 @@
+{
+  "name": "@blockrun/routerbench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "RouterBench: public task manifests, source adapters and validators for evaluating LLM routers. Pointers to upstream tasks only; no task data is vendored.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test scripts/*.test.mjs scripts/lib/*.test.mjs",
+    "smoke": "node scripts/compare.mjs fixtures/smoke-outcomes.json",
+    "validate:agent-text-v3": "node scripts/validate-public-corpus.mjs corpora/routerbench-public-agent-text-v3.json sources/public-source-catalog.json",
+    "audit:agent-text-v3": "node scripts/audit-corpus.mjs corpora/routerbench-public-agent-text-v3.json config/routerbench-public-agent-text-v3.json",
+    "lock:agent-text-v3": "node scripts/lock-corpus.mjs corpora/routerbench-public-agent-text-v3.json corpora/routerbench-public-agent-text-v3.lock.json sources/public-source-catalog.json",
+    "check:agent-text-v3-lock": "node scripts/lock-corpus.mjs --check corpora/routerbench-public-agent-text-v3.json corpora/routerbench-public-agent-text-v3.lock.json sources/public-source-catalog.json",
+    "score:agent-text-v3": "node scripts/score-agent-text-v3.mjs",
+    "build:public-core": "node scripts/build-public-core.mjs",
+    "build:mgsm": "node scripts/build-mgsm-slice.mjs",
+    "build:gpqa": "node scripts/build-gpqa-slice.mjs",
+    "build:tau": "node scripts/build-tau-slice.mjs",
+    "build:terminal": "node scripts/build-terminal-slice.mjs",
+    "build:browsecomp": "node scripts/build-browsecomp-slice.mjs",
+    "build:mmmu": "python3 scripts/build_mmmu_slice.py",
+    "build:ruler": "node scripts/build-ruler-slice.mjs",
+    "materialize:ruler": "node scripts/materialize-ruler.mjs tmp/upstream/ruler-pinned tmp/invocations-ruler.jsonl tmp/materialized-ruler.jsonl",
+    "build:swe": "python3 scripts/build_swe_verified_slice.py",
+    "merge:corpora": "node scripts/merge-corpora.mjs",
+    "validate:matrix": "node scripts/validate-outcome-matrix.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
