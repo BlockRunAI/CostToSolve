@@ -1,9 +1,9 @@
 {
-  "name": "@blockrun/routerbench",
+  "name": "@blockrun/costtosolve",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "RouterBench: public task manifests, source adapters and validators for evaluating LLM routers. Pointers to upstream tasks only; no task data is vendored.",
+  "description": "CostToSolve: public task manifests, source adapters and validators for evaluating LLM routers. Pointers to upstream tasks only; no task data is vendored.",
   "license": "MIT",
   "scripts": {
     "test": "node --test scripts/*.test.mjs scripts/lib/*.test.mjs",

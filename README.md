@@ -1,6 +1,6 @@
-# RouterBench
+# CostToSolve
 
-RouterBench is a public, reproducible benchmark for LLM routers: systems that
+CostToSolve is a public, reproducible benchmark for LLM routers: systems that
 pick which model should serve a request. It measures what a routing choice is
 worth in practice, as **cost per successful task** on real agent workloads.
 
@@ -71,3 +71,10 @@ own licences, listed per source in `sources/public-source-catalog.json` and per
 task in the corpus.
 
 Issues and reruns that disagree with us are welcome.
+
+## Name
+
+CostToSolve was published as "RouterBench" on 2026-12-07 and renamed the next day
+to avoid confusion with Martian's RouterBench (Hu et al., 2024, arXiv:2403.12031),
+an unrelated earlier benchmark. Corpus files keep their `routerbench-public-*`
+file names and ids so existing locks and hashes stay valid.
